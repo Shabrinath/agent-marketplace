@@ -1,14 +1,10 @@
-# Agent Marketplace - 
+# Agent Marketplace
 
-> This project implements a pattern for distributing reusable [GitHub Copilot Agent Plugins](https://code.visualstudio.com/docs/agent-customization/agent-plugins) - Skills, Agents, MCP Servers, and Hooks - across teams using a single Central Git repository.
->
-> **The problem:** teams were copying `SKILL.md` and `.agent.md` files manually, with no shared versioning or discoverability.
->
-> **The solution:** one Git repo acts as a **marketplace**. Teams add it to `settings.json` as a `chat.plugins.marketplaces` source - VS Code handles discovery, install, and automatic updates via the Extensions view. No manual file copying ever again.
+This repo demostartes about centralized Git-based marketplace for distributing reusable GitHub Copilot Agent Plugins across teams, including Skills, Agents, MCP Servers, and Hooks.
 
-[![VS Code](https://img.shields.io/badge/VS%20Code-1.123%2B-blue?logo=visual-studio-code)](https://code.visualstudio.com/)
-[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-required-black?logo=github)](https://github.com/features/copilot)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+This repository solves the problem of manually copying `SKILL.md`, `.agent.md`, MCP server, and hook files between projects. Instead, teams publish reusable components in one central Git repository, configure it as a `chat.plugins.marketplaces` source in VS Code, and use the Extensions view to discover, install, and receive updates automatically.
+
+This pattern provides shared versioning, better discoverability, easier maintenance, and a consistent way for teams to reuse AI-assisted development tooling without manual file copying.
 
 ---
 
