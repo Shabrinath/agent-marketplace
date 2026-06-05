@@ -1,4 +1,4 @@
-# Agent Marketplace - VS Code Copilot Plugins Hub
+# Agent Marketplace - 
 
 > This project implements a pattern for distributing reusable [GitHub Copilot Agent Plugins](https://code.visualstudio.com/docs/agent-customization/agent-plugins) - Skills, Agents, MCP Servers, and Hooks - across teams using a single Central Git repository.
 >
@@ -14,7 +14,6 @@
 
 ## Table of Contents
 
-- [What Is an Agent Plugin?](#what-is-an-agent-plugin)
 - [Why a Marketplace for Teams?](#why-a-marketplace-for-teams)
 - [Prerequisites](#prerequisites)
 - [Plugin Structure](#plugin-structure)
@@ -27,30 +26,6 @@
 - [Workspace Plugin Recommendations](#workspace-plugin-recommendations)
 - [Suggested Repo Names](#suggested-repo-names)
 - [LinkedIn / GitHub Showcase](#linkedin--github-showcase)
-
----
-
-## What Is an Agent Plugin?
-
-> **Official definition:** Agent plugins are prepackaged bundles of agent customizations that you can discover and install from plugin marketplaces in Visual Studio Code.
->  [VS Code Docs](https://code.visualstudio.com/docs/agent-customization/agent-plugins)
-
-A single plugin can provide **any combination** of:
-
-| Artifact | What it does |
-|---|---|
-| **Skill** (`SKILL.md`) | On-demand instructions that teach Copilot a repeatable workflow (e.g. scaffold tests, generate SQL) |
-| **Agent** (`.agent.md`) | A named Copilot persona with a system prompt, tool restrictions, and skill references |
-| **MCP Server** (`.mcp.json`) | External tool integrations surfaced as Copilot tools (databases, APIs, dashboards) |
-| **Hook** (`hooks.json`) | Shell commands that fire at agent lifecycle events (e.g. auto-format after every file write) |
-| **Slash Command** | `/commands` callable directly in Copilot Chat |
-
-Plugins work **alongside** your locally defined customizations  they don't replace them. Once installed, a plugin's skills appear in *Configure Skills*, its agents appear in the Chat dropdown, and its MCP servers appear in the MCP server list.
-
-**Example:** A `testing-plugin` might bundle:
-- a `test-runner` skill with supporting shell scripts
-- a `test-reviewer` agent with read-only tool restrictions
-- an MCP server connecting to a test reporting dashboard
 
 ---
 
